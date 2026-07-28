@@ -396,5 +396,25 @@ body, button { font-family: 'Be Vietnam Pro', sans-serif; }
 .theme-dark .map-grid button.map-group-3:not(.current) { border-color: #b79a5e; color: #e7cf91; background: #3d3525; }
 .theme-dark .map-grid button.map-group-4:not(.current) { border-color: #9a78b0; color: #d0b8e4; background: #382d3d; }
 .theme-dark .map-grid button.map-group-5:not(.current) { border-color: #6eaeb1; color: #a8dadd; background: #293a3c; }
+.part-selection-layout { display: grid; grid-template-columns: minmax(0, 1.85fr) minmax(270px, .8fr); gap: 30px; align-items: start; }
+.part-selection-layout .part-picker { padding: 48px 0 24px; }
+.part-selection-layout > .part-picker:nth-child(2) .part-grid { grid-template-columns: 1fr; }
+.part-selection-layout .section-heading h2 { font-size: 32px; }
+.part-selection-layout .part-card { min-height: 116px; padding: 12px 13px; grid-template-columns: 57px 1fr; column-gap: 10px; }
+.part-selection-layout .part-card-label { white-space: nowrap; font-size: 16px; }
+.part-selection-layout .part-card-copy strong { font-size: 14px; line-height: 1.15; }
+.part-selection-layout .part-card-copy small { margin-top: 3px; font-size: 10px; line-height: 1.25; }
+.part-selection-layout .part-card-status { margin-top: 7px; font-size: 9px; }
+.part-selection-layout .part-card.active { padding: 11px 12px; }
+@media (max-width: 900px) {
+  .part-selection-layout { grid-template-columns: 1fr; gap: 0; }
+  .part-selection-layout > .part-picker:nth-child(2) .part-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 760px) {
+  .part-selection-layout .part-picker { padding: 40px 0 12px; }
+  .part-selection-layout .section-heading h2 { font-size: 26px; }
+  .part-selection-layout > .part-picker:nth-child(2) .part-grid { grid-template-columns: 1fr; }
+  .part-selection-layout .part-card { grid-template-columns: 57px 1fr auto; }
+}
 .theme-dark .map-grid button.current { border-color: var(--green); color: #241c21; background: var(--green); }
 .theme-dark .map-grid button.answered:not(.current) { border-color: #80566a; color: var(--green); background: var(--soft-green); }

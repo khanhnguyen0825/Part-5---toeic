@@ -30,7 +30,7 @@ export function Hero({ activePart, questionCount }) {
 
 export function PartPicker({ parts, selectedPartId, onChoose, sectionLabel, sectionName }) {
   return <section className="part-picker" aria-label={`Chọn phần ${sectionName}`}>
-    <div className="section-heading"><div><p className="eyebrow">{sectionLabel}</p><h2>{sectionName} · Chọn phần muốn học</h2></div><span className="count-label">{parts.length} phần</span></div>
+    <div className="section-heading"><div><p className="eyebrow">{sectionLabel}</p><h2>{sectionName}</h2></div><span className="count-label">{parts.length} phần</span></div>
     <div className="part-grid">{parts.map((part) => <button className={`part-card ${selectedPartId === part.id ? 'active' : ''} ${part.available ? '' : 'coming-soon'}`} key={part.id} onClick={() => onChoose(part)} disabled={!part.available}><span className="part-card-label">{part.label}</span><span className="part-card-copy"><strong>{part.title}</strong><small>{part.description}</small></span><span className="part-card-status">{part.available ? 'Đang học' : 'Sắp có'}</span></button>)}</div>
   </section>
 }
