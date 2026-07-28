@@ -12,6 +12,48 @@ const q = (number, prompt, options, answer, group) => ({
 const rows = (data, setId) => data.map(([number, prompt, options, answer], index) => q(number, prompt, options, answer, `${setId}-group-${index === 0 ? 1 : Math.floor(index / 3) + 1}`))
 
 const setOneRows = [
+  [32, 'Where most likely are the speakers?', 'At an airport|At an office building|At a shopping center|At a hotel', 3],
+  [33, 'What was the woman unable to do this morning?', 'Open a door|Make photocopies|Find a taxi|Process a payment', 0],
+  [34, "What does the woman like about the man's suggestion?", 'It accommodates her schedule|It is affordable|It will help increase sales|It will reduce commuting time', 0],
+  [35, 'Where does the woman most likely work?', "At a sports stadium|At a fitness center|At a doctor's office|At a library", 1],
+  [36, 'What does the man ask about?', 'A discount|A form|A business location|A parking policy', 0],
+  [37, 'What will the woman do next?', 'Post a sign|Confirm an account number|Provide a tour|Look at a schedule', 2],
+  [38, 'Who is the man?', 'A lawyer|An electrician|A dentist|A banker', 2],
+  [39, 'Why does the man apologize?', 'Some documents are missing|Some equipment is not working|An assistant is late|A policy was not explained', 3],
+  [40, 'Why is Ms. Yamamoto asked to fill out a form?', 'To update her contact information|To set up a payment plan|To request some records|To opt for paperless statements', 2],
+  [41, 'Why did the man call?', 'To discuss an advertising strategy|To inquire about a loan|To request legal assistance|To update contact information', 2],
+  [42, 'What type of company is the man planning to purchase?', 'An accounting firm|A bookstore|A travel agency|A coffee shop', 3],
+  [43, 'Why does the man ask for an online meeting?', 'He will be out of town|His car is not working|Business hours are inconvenient|A location is difficult to find', 0],
+  [44, 'What is the man concerned about?', 'Venue availability|Product efficiency|A project budget|A guest list', 2],
+  [45, 'Who is Stefan Vogel?', 'A furniture designer|A photographer|An accountant|An event planner', 1],
+  [46, 'What will the speakers do this afternoon?', 'Review some plans|Consult with a graphic designer|Choose some colors|Survey other team members', 0],
+  [47, 'What are the speakers discussing?', 'Some broken locks|Some missing equipment|A department purchase|A floor plan', 0],
+  [48, 'Which department does the man most likely work in?', 'Human Resources|Legal|Maintenance|Sales', 2],
+  [49, 'What does the woman imply when she says, "I was there this morning"?', 'A schedule will be revised|A problem was not resolved|An explanation is not necessary|An appointment ended early', 1],
+  [50, 'What type of product are the speakers discussing?', 'Pencils|Backpacks|Sneakers|Folders', 1],
+  [51, 'What is the woman frustrated by?', 'Some customers wrote a negative review|Some equipment is malfunctioning|Some team members are unavailable|Some packages have not arrived', 2],
+  [52, 'Why does the man say, "The school year is starting in three months"?', 'To request some time off from work|To correct an error in a schedule|To express interest in an assignment|To emphasize the need for urgency', 3],
+  [53, 'What does the man say about some contacts in China?', 'They submitted some preliminary results|They requested help with a presentation|They are celebrating a holiday|They are coming to visit soon', 2],
+  [54, 'What does the woman imply when she says, "we did not allocate funds for a project leader"?', 'She thinks a project deadline should be extended|She is surprised by a suggestion|A scheduled meeting should take place|A project leader will not be hired', 2],
+  [55, 'What does the woman say about some travel expenses?', 'They are unnecessary|They have been refunded|They require receipts|They were charged to the company', 0],
+  [56, "Why does the woman say, 'It’s not on Thursday'?", 'To indicate relief|To request an extension|To confirm availability|To express surprise', 3],
+  [57, 'What problem does the woman mention?', 'She cannot access some data|She did not receive a travel reimbursement|A client is unavailable|Transportation is unreliable', 0],
+  [58, 'What does the man say he will do?', 'Check a reservation|Contact a coworker|Print out a form|Review a document', 1],
+  [59, 'Where does the woman work?', 'At a museum|At a movie theater|At a newspaper office|At a photography studio', 0],
+  [60, 'Who does the woman say she has hired?', 'An engineer|A musician|An interpreter|A scientist', 2],
+  [61, 'What problem does the man mention?', 'Traffic noise|Late deliveries|Uncomfortable seating|Inadequate lighting', 3],
+  [62, 'Why does the man apologize?', 'He lost a key|He arrived late|He turned off some equipment|He forgot an instruction manual', 1],
+  [63, 'According to the woman, why will the speakers be very busy today?', 'The agency is offering a discount|A new rental office is opening|There is a conference in town|A sporting event will take place', 2],
+  [64, 'Look at the graphic. Where will the man go first?', 'Area 1|Area 2|Area 3|Area 4', 1],
+  [65, 'Where does the conversation take place?', 'At a concert hall|At a museum|At a sports stadium|At a movie theater', 0],
+  [66, 'Look at the graphic. Why is the woman’s ticket discounted?', 'It is a Monday|It is after 5 P.M.|She is a student|She is a member', 0],
+  [67, 'What will the woman most likely do next?', 'Select a meeting time|Eat at a café|Go on a tour|Attend a lecture', 3],
+  [68, 'Where does the conversation most likely take place?', 'At a café|At an electronics shop|At a stationery store|At a clothing store', 0],
+  [69, 'Look at the graphic. How much will the man save on his purchase?', '5%|3%|7%|2%', 3],
+  [70, 'What does the man say he will do later today?', 'Call a business|Return some merchandise|Fill out an online survey|Hang up some posters', 0],
+]
+
+const setTwoRows = [
   [32, 'Where does the woman work?', 'At an electronics store|At a newspaper publisher|At a bank|At a hotel', 3],
   [33, 'Why is the man calling?', 'To update a mailing address|To complain about a billing error|To inquire about a job opening|To request a price estimate', 2],
   [34, 'What does the woman say she will do next?', 'Schedule an appointment|Talk to a coworker|Process a refund|Send some samples', 1],
@@ -36,23 +78,9 @@ const setOneRows = [
   [53, 'What problem does the woman mention?', 'A vehicle is out of service|An employee is late|A shipment was damaged|Traffic is heavy', 2],
   [54, 'Where do the speakers most likely work?', 'At a recording studio|At a catering company|At a radio station|At a car dealership', 1],
   [55, 'What does the man say he will do next?', 'Arrange for a car repair|Order some kitchen supplies|Carry some items|Offer a refund', 2],
-  [56, "Why does the woman say, 'It’s not on Thursday'?", 'To indicate relief|To request an extension|To confirm availability|To express surprise', 3],
-  [57, 'What problem does the woman mention?', 'She cannot access some data|She did not receive a travel reimbursement|A client is unavailable|Transportation is unreliable', 0],
-  [58, 'What does the man say he will do?', 'Check a reservation|Contact a coworker|Print out a form|Review a document', 1],
-  [62, 'Why does the man apologize?', 'He lost a key|He arrived late|He turned off some equipment|He forgot an instruction manual', 1],
-  [63, 'According to the woman, why will the speakers be very busy today?', 'The agency is offering a discount|A new rental office is opening|There is a conference in town|A sporting event will take place', 2],
-  [64, 'Look at the graphic. Where will the man go first?', 'Area 1|Area 2|Area 3|Area 4', 1],
-  [65, 'Where does the conversation take place?', 'At a concert hall|At a museum|At a sports stadium|At a movie theater', 0],
-  [66, 'Look at the graphic. Why is the woman’s ticket discounted?', 'It is a Monday|It is after 5 P.M.|She is a student|She is a member', 0],
-  [67, 'What will the woman most likely do next?', 'Select a meeting time|Eat at a café|Go on a tour|Attend a lecture', 3],
-  [68, 'Where does the conversation most likely take place?', 'At a café|At an electronics shop|At a stationery store|At a clothing store', 0],
-  [69, 'Look at the graphic. How much will the man save on his purchase?', '5%|3%|7%|2%', 3],
-  [70, 'What does the man say he will do later today?', 'Call a business|Return some merchandise|Fill out an online survey|Hang up some posters', 0],
 ]
 
-const setTwoRows = setOneRows.filter(([number]) => number <= 55)
-
 export const listeningPart3Sets = [
-  { id: 'listening-part3-set-1', title: 'Đề 01', label: '12 bài nghe · Câu 32–70 (bỏ nhóm thiếu Câu 61)', color: 'coral', questions: rows(setOneRows, 'set-1') },
+  { id: 'listening-part3-set-1', title: 'Đề 01', label: '13 bài nghe · Câu 32–70', color: 'coral', questions: rows(setOneRows, 'set-1') },
   { id: 'listening-part3-set-2', title: 'Đề 02', label: 'Đề 02 · 8 bài nghe có dữ liệu · Câu 32–55', color: 'mint', questions: rows(setTwoRows, 'set-2') },
 ]
