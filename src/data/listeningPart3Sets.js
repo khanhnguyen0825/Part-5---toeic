@@ -78,9 +78,24 @@ const setTwoRows = [
   [53, 'What problem does the woman mention?', 'A vehicle is out of service|An employee is late|A shipment was damaged|Traffic is heavy', 2],
   [54, 'Where do the speakers most likely work?', 'At a recording studio|At a catering company|At a radio station|At a car dealership', 1],
   [55, 'What does the man say he will do next?', 'Arrange for a car repair|Order some kitchen supplies|Carry some items|Offer a refund', 2],
+  [56, 'What project is the man working on?', 'Updating a Web site|Editing a catalog|Organizing a company banquet|Writing a magazine article', 0],
+  [57, 'What does the woman suggest changing?', 'A company logo|A project deadline|Some prices|Some photographs', 3],
+  [58, 'What does the man say he will do?', 'Contact some colleagues|Review an inventory report|Borrow some equipment|Check a company handbook', 0],
+  [59, 'Which industry do the speakers most likely work in?', 'Tourism|Agriculture|Education|Engineering', 3],
+  [60, 'What does the man say he is concerned about?', 'Expenses|Safety|Competition|Space', 3],
+  [61, 'What does the man agree to do?', 'Apply for some funding|Do some research|Organize a business trip|Assemble a work crew', 1],
+  [62, 'Who is a gift for?', 'Donors|Volunteers|Employees|Clients', 2],
+  [63, 'Look at the graphic. What is the price of the item the man recommends?', '$21|$18|$24|$15', 2],
+  [64, 'What is the woman going to send to the man?', 'A graphic file|A list of names|A delivery address|An account number', 0],
+  [65, "What is the purpose of the woman's trip?", 'To attend a conference|To take a vacation|To meet with some potential clients|To assist with a branch opening', 3],
+  [66, 'What does the woman agree to do?', 'Give a presentation|Pay an additional fee|Travel on a different day|Make a dinner reservation', 2],
+  [67, 'Look at the graphic. Which seat does the woman request?', '26D|26F|27D|27E', 1],
+  [68, 'Who most likely are the speakers?', 'Urban planners|Journalists|Engineers|Environmental scientists', 1],
+  [69, 'Look at the graphic. Which site has already been completed?', 'Site A|Site B|Site C|Site D', 3],
+  [70, 'What does the man suggest focusing on?', 'Work opportunities|Wind turbine costs|Supply chain issues|Power capacity', 0],
 ]
 
 export const listeningPart3Sets = [
   { id: 'listening-part3-set-1', title: 'Đề 01', label: '13 bài nghe · Câu 32–70', color: 'coral', questions: rows(setOneRows, 'set-1') },
-  { id: 'listening-part3-set-2', title: 'Đề 02', label: 'Đề 02 · 8 bài nghe có dữ liệu · Câu 32–55', color: 'mint', questions: rows(setTwoRows, 'set-2') },
+  { id: 'listening-part3-set-2', title: 'Đề 02', label: 'Đề 02 · 13 bài nghe có dữ liệu · Câu 32–70', color: 'mint', questions: rows(setTwoRows, 'set-2') },
 ]
